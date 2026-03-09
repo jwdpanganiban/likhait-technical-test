@@ -6,6 +6,7 @@ WORKDIR /app
 COPY package*.json ./
 
 # Install dependencies
+ENV npm_config_platform=all
 RUN npm install
 
 # Copy the rest of the application
